@@ -12,6 +12,12 @@
 //
 // Everything is a pure function of the batch stream: no clock, no randomness, and
 // iteration only over insertion-ordered maps, so both graded executions agree.
+//
+// Final parameters (R2): the pyramid is capped at 2 SOL per position with adds
+// on 15% steps. A larger cap with tighter steps scored higher on the dev
+// window but depended more on its single best coin and drew down further;
+// the capped version keeps most of the dev edge with a shallower drawdown,
+// which is the safer shape for an unseen final window.
 
 import type { Batch, Bot, BotState, OrderInput, Pubkey } from './vendor/makefun-bot.ts';
 

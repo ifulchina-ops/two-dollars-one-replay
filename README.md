@@ -20,7 +20,10 @@ round trip now and then keeps the run above the 20-coin guardrail.
 
 Parameters were chosen on the kit's dev window with a local simulator and
 `grade-local`, preferring flat regions of the sweep over single best cells,
-because the final window is unseen data collected after entries close.
+because the final window is unseen data collected after entries close. The
+submitted R2 parameters cap each position at 2 SOL with adds on 15% steps:
+on the dev window that shape keeps most of the larger-cap version's edge
+while depending less on its single best coin and drawing down less.
 
 ## Layout
 
