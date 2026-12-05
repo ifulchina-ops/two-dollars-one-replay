@@ -28,8 +28,8 @@ const NEAR_HIGH = 0.95; // price near the highest seen since creation
 // ---- sizing: pyramid into strength ------------------------------------------
 const FIRST_BUY_SOL = 0.5; // the 1%-of-reserve cap binds first at entry
 const ADD_BUY_SOL = 0.5;
-const MAX_STAKE_SOL = 3; // per position, all buys together
-const ADD_STEP = 1.1; // add only 10% above the last buy's decision price
+const MAX_STAKE_SOL = 2.0; // per position, all buys together
+const ADD_STEP = 1.15; // add only 15% above the last buy's decision price
 const ADD_MIN_RECENT_NET_SOL = 0.5;
 const MIN_BUY_SOL = 0.05;
 const CAP_SHARE = 0.85; // spend at most this share of the size cap
